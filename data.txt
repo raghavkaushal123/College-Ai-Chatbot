@@ -1,0 +1,92 @@
+BMS College of Engineering (BMSCE) Overview:
+BMS College of Engineering (BMSCE) is an autonomous engineering college located in Basavanagudi, Bangalore, Karnataka. Established in 1946 by Late Sri B. M. Sreenivasaiah and nurtured by his son Late Sri B. S. Narayan, BMSCE is the first private engineering college in India. BMSCE is affiliated with Visvesvaraya Technological University (VTU) and approved by AICTE. It holds an 'A++' grade accreditation from NAAC with a CGPA score of 3.83 out of 4, making it one of the highest-rated engineering institutions in India.
+
+BMSCE Location & Contact Details:
+Address: P.O. Box No.: 1908, Bull Temple Road, Basavanagudi, Bengaluru, Karnataka 560019, India.
+Website: https://www.bmsce.ac.in
+Phone: +91-80-26622130 / +91-80-26622135
+Nearest Metro Station: National College Metro Station (Green Line) and Lalbagh Metro Station.
+Principal: Dr. S. Muralidhara.
+
+Undergraduate Courses (B.E. / B.Tech Programs):
+BMSCE offers 15+ Bachelor of Engineering (B.E.) undergraduate programs:
+1. Computer Science and Engineering (CSE)
+2. Information Science and Engineering (ISE)
+3. Artificial Intelligence & Data Science (AI&DS)
+4. Computer Science & Engineering (Data Science)
+5. Computer Science & Engineering (IoT & Cyber Security)
+6. Electronics and Communication Engineering (ECE)
+7. Electrical and Electronics Engineering (EEE)
+8. Mechanical Engineering
+9. Civil Engineering
+10. Biotechnology
+11. Chemical Engineering
+12. Medical Electronics Engineering
+13. Industrial Engineering and Management (IEM)
+14. Aerospace Engineering
+15. Telecommunication Engineering
+
+Postgraduate & Doctoral Programs (M.Tech, MBA, MCA, Ph.D):
+Postgraduate programs at BMSCE include:
+- Master of Business Administration (MBA): 2-year full-time autonomous program specializing in Finance, Marketing, and Human Resources.
+- Master of Computer Applications (MCA): 2-year full-time program focusing on Software Development and Cloud Technologies.
+- M.Tech Specializations: Computer Science, Digital Communication, VLSI Design & Embedded Systems, Machine Design, Construction Technology, Transportation Engineering, Environmental Engineering, Power Electronics, Biomedical Signal Processing.
+- Ph.D. & M.Sc. (Engineering by Research): Available across all major engineering departments recognized as VTU Research Centers.
+
+Admission Process & Eligibility Criteria:
+Undergraduate (B.E.) Admission Pathways:
+1. KCET (Karnataka CET): Government seat quota for Karnataka domiciled students based on rank.
+2. COMEDK UGET: All-India merit quota based on COMEDK entrance exam score.
+3. Management Quota: Direct admission based on 10+2 marks (minimum 60% aggregate in Physics, Mathematics & Chemistry/Computer Science) and merit selection.
+Eligibility for B.E.: Candidate must have passed 10+2 / 2nd PUC with minimum 45% aggregate (40% for SC/ST/OBC) in Physics and Mathematics along with Chemistry/Bio-Technology/Biology/Electronics/Computer Science.
+
+Typical Entrance Cutoff Ranks for BMSCE (General Category):
+- Computer Science Engineering (CSE): KCET Rank ~300 - 800 | COMEDK Rank ~500 - 1200
+- Information Science Engineering (ISE): KCET Rank ~800 - 1500 | COMEDK Rank ~1200 - 2200
+- AI & Data Science (AI&DS): KCET Rank ~1000 - 2000 | COMEDK Rank ~1800 - 3000
+- Electronics & Communication (ECE): KCET Rank ~1500 - 3500 | COMEDK Rank ~2500 - 5000
+- Mechanical Engineering: KCET Rank ~8000 - 25000 | COMEDK Rank ~15000 - 35000
+- Civil Engineering: KCET Rank ~15000 - 35000 | COMEDK Rank ~25000 - 50000
+
+Placements & Career Opportunities:
+BMSCE has a dedicated Training and Placement Cell.
+- Highest International Package: INR 50+ LPA.
+- Highest Domestic Package: INR 44 LPA - 48 LPA (offered by tech giants like Microsoft and Amazon).
+- Average Package: INR 10.5 - 11.5 LPA across circuit branches (CSE/ISE/ECE).
+- Top Recruiters: Microsoft, Amazon, Cisco, Goldman Sachs, SAP Labs, Oracle, Qualcomm, Samsung R&D, Texas Instruments, Intel, Deloitte, Accenture, Infosys, Wipro, TCS Digital, Mercedes-Benz, Bosch.
+- Placement Rate: Over 85% to 90% of eligible students secure job offers annually with 1000+ total job offers generated per batch.
+
+Hostels & Residential Facilities:
+BMSCE provides separate, well-maintained hostels for Boys and Girls on and near the campus:
+- Boys Hostels: BMS Boys Hostel (N-Block, International Hostel, Post Graduate Hostel). Facilities include Wi-Fi, 24/7 security, study rooms, mess with vegetarian and non-vegetarian food, solar hot water, laundry, and indoor games.
+- Girls Hostels: BMS Girls Hostel (Main Campus & Campus Extension). Fully secured with biometric access, CCTV monitoring, resident wardens, hygienic dining hall, and medical assistance.
+Hostel Fee: Approximately INR 1.10 Lakhs to 1.80 Lakhs per annum depending on room type (Single, Double, Triple sharing with AC / Non-AC options).
+
+Central Library & Information Center:
+- Facilities: The central library spans over 45,000 sq. ft. across multiple floors.
+- Collection: Contains over 150,000 volumes of books, subscriptions to IEEE Xplore, ScienceDirect, Springer, ASCE, ASME digital libraries, e-journals, e-books, and NPTEL courseware.
+- Timings: Open from 8:00 AM to 10:00 PM on working days, and extended during examination periods.
+- Digital Library & Study Zone: Equipped with 100+ computer workstations, high-speed internet, silent reading halls, and reprographic services.
+
+Campus Infrastructure & Amenities:
+- Classrooms: Smart classrooms with interactive projectors and acoustic design.
+- Laboratories: State-of-the-art labs powered by industry partners (e.g., Samsung Innovation Lab, Intel Intelligent Systems Lab, Dassault Systèmes Center).
+- Sports Complex: Outdoor grounds for Cricket, Football, Basketball, Volleyball, Tennis courts, and indoor sports arena for Badminton, Table Tennis, and Chess. Modern gymnasium on campus.
+- Food & Dining: Multiple cafeterias including Campus Food Court, Nescafe Parlor, Amul kiosk, and Bakery offering diverse cuisines.
+- Health Center: On-campus medical clinic with resident doctor, nurse, and emergency ambulance service tied up with nearby hospitals.
+
+Student Life, Cultural & Technical Clubs:
+- UTSAV: One of Karnataka's largest annual inter-collegiate cultural festivals, hosted every year at BMSCE with music concerts, dance competitions, fashion shows, and art events.
+- Phase Shift: Annual national-level inter-collegiate technical symposium featuring hackathons, robotics challenges, paper presentations, and coding contests.
+- Student Clubs: IEEE BMSCE Student Branch, ACM Student Chapter, Rotaract Club of BMSCE, Fine Arts Club, Ninaad (Music Club), Chirantana (Kannada Sangha), Mountaineering Club, CodeChef / Competitive Coding Club, Formula Student Team (BMSCE Racing).
+
+Scholarships & Financial Assistance:
+BMSCE supports meritorious and economically deserving students through multiple scholarship schemes:
+- Government Scholarships: SSP (State Scholarship Portal), NSP (National Scholarship Portal), Post-Metric Scholarships for SC/ST/OBC students.
+- Private & Management Scholarships: BMS Educational Trust Merit Scholarships, Jindal Trust Scholarship, MHRD Central Sector Scheme.
+- Defense Personnel Wards & Single Girl Child Concessions.
+
+Research, Innovation & Incubation:
+- BMSCE Centre for Innovation, Incubation and Entrepreneurship (CIIE) nurtures student startups with seed funding, mentorship, and patent filing support.
+- BMSCE faculty and research scholars publish 300+ research papers annually in Scopus and Web of Science indexed journals.
+- Active research grants from DST, ISRO, DRDO, AICTE, and VGST.
